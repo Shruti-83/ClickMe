@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Effect Heart - Tech Talker 360</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @charset "utf-8";
+        /* CSS Document */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            overflow-wrap: break-word; 
+            word-wrap: break-word;
+        }
+      
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Prevents scrollbars from appearing */
+            font-family: Arial, sans-serif;
+            background-color: #111; /* Dark background to make text pop */
+        }
+
+        /* The master layout container */
+        .screen-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        /* Shared layout properties for all positioned text */
+        .text-item {
+            position: absolute;
+            color: #ffffff;
+            font-size: 9rem;
+            font-weight: bold;
+            padding: 10px;
+            background-color: transparent; /* Subtle box border shadow */
+           text-align: center;
+            opacity: 0.7;
+            white-space: nowrap; 
+        }
+        @media screen and (min-width: 601px) {
+.text-item {
+    font-size: 9rem;
+   
+  
+  }
+}
+
+/* If the screen size is 600px wide or less, set the font-size of <div> to 30px */
+@media screen and (max-width: 600px) {
+.text-item {
+    font-size: 3rem;
+   
+  }
+}
+
+     
+        /* Position 5: Absolute Center of the Screen */
+        .center-screen {
+            top: 50%;
+            left: 50%;
+            /* Shifts the element back by half its width/height to perfectly center it */
+            transform: translate(-50%, -50%); 
+             /* Highlight color for center text */
+        }
+
+    
+    </style>
+   
+
+</head>
+<body>
+    <div class="screen-container">
+        <canvas id="canvas" width="2500" height="1000"></canvas>
+
+       <div class="text-item center-screen">I Love MySelf</div> 
+      
+    </div>
+        
+        
+  
+    
+    
+
+</body>
+<script src="script.js"></script>
+</html>
+
